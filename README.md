@@ -28,6 +28,9 @@ node index.js
 ```
 
 Server starts at: **http://localhost:4000**
+<img width="1494" height="781" alt="Screenshot 2025-11-11 at 10 37 00 AM" src="https://github.com/user-attachments/assets/6cfabf16-8856-40e6-b8b8-3ccd58c995c2" />
+
+
 
 ### 2. Open Apollo Sandbox
 
